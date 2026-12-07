@@ -169,6 +169,7 @@ a.tl-node:hover .tl-month { text-decoration: underline; }
 .email { color: var(--color-fg-accent); overflow-wrap: anywhere; }
 .draft { color: var(--color-fg-muted); }
 .about-photo { max-width: 480px; }
+.about-photo .frame { aspect-ratio: 2 / 3; }
 @media (min-width: 600px) { .about { padding-block: var(--space-12); } .about-text h1 { font-size: var(--font-size-4xl); } }
 @media (min-width: 1024px) { .about { grid-template-columns: 3fr 2fr; justify-content: space-between; gap: var(--gutter); } .about-photo { max-width: none; } }
 
